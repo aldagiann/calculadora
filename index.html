@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simulador de Ahorro Energético</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <div class="container">
+    <h1>Simulador de ahorro energético</h1>
+    
+    <label for="consumo">Consumo mensual (kWh):</label>
+    <input type="number" id="consumo" placeholder="Ej: 350">
+    
+    <label for="precio">Precio por kWh (ARS):</label>
+    <input type="number" id="precio" placeholder="Ej: 50">
+    
+    <label for="pack">Selecciona un pack de servicios:</label>
+    <select id="pack">
+      <option value="0.15">Pack Básico (15% ahorro)</option>
+      <option value="0.25">Pack Premium (25% ahorro)</option>
+      <option value="0.35">Pack Full (35% ahorro)</option>
+    </select>
+    
+    <button onclick="calcularAhorro()">Calcular</button>
+    
+    <div id="resultado"></div>
+    <canvas id="grafico" width="400" height="200"></canvas>
+  </div>
+  
+  <script src="script.js"></script>
+</body>
+</html>
