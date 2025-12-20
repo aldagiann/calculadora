@@ -1,35 +1,58 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Simulador de Ahorro Energético</title>
-  <link rel="stylesheet" href="style.css">
-  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Domótica Accesible</title>
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <div class="container">
-    <h1>Simulador de ahorro energético</h1>
-    
-    <label for="consumo">Consumo mensual (kWh):</label>
-    <input type="number" id="consumo" placeholder="Ej: 350">
-    
-    <label for="precio">Precio por kWh (ARS):</label>
-    <input type="number" id="precio" placeholder="Ej: 50">
-    
-    <label for="pack">Selecciona un pack de servicios:</label>
-    <select id="pack">
-      <option value="0.15">Pack Básico (15% ahorro)</option>
-      <option value="0.25">Pack Premium (25% ahorro)</option>
-      <option value="0.35">Pack Full (35% ahorro)</option>
-    </select>
-    
-    <button onclick="calcularAhorro()">Calcular</button>
-    
-    <div id="resultado"></div>
-    <canvas id="grafico" width="400" height="200"></canvas>
-  </div>
-  
-  <script src="script.js"></script>
+  <header class="hero">
+    <h1>Domótica accesible: seguridad, ahorro y comodidad al alcance de todos</h1>
+    <a href="#demo" class="cta">Solicita tu demostración</a>
+  </header>
+
+  <section id="demo" class="section dark">
+    <h2>Demostración</h2>
+    <p>Mira cómo la tecnología transforma tu hogar en un espacio más seguro y eficiente.</p>
+    <div class="video-container">
+      <iframe src="demo-video.mp4" frameborder="0" allowfullscreen></iframe>
+    </div>
+    <a href="#consulta" class="cta secondary">Agendar demo personalizada</a>
+  </section>
+
+  <section id="consulta" class="section light">
+    <h2>Consulta Online</h2>
+    <form>
+      <input type="text" placeholder="Nombre" required />
+      <input type="email" placeholder="Correo electrónico" required />
+      <textarea placeholder="Consulta" required></textarea>
+      <button type="submit">Enviar</button>
+    </form>
+  </section>
+
+  <section class="section dark">
+    <h2>Beneficios</h2>
+    <div class="benefits">
+      <div class="benefit"><span>💡</span><h3>Ahorro energético</h3><p>Optimiza consumo y reduce costos.</p></div>
+      <div class="benefit"><span>🔒</span><h3>Seguridad confiable</h3><p>Monitoreo y control remoto.</p></div>
+      <div class="benefit"><span>🌍</span><h3>Accesibilidad universal</h3><p>Pensado para todos los usuarios.</p></div>
+      <div class="benefit"><span>⚙️</span><h3>Instalación rápida</h3><p>Sin complicaciones técnicas.</p></div>
+    </div>
+  </section>
+
+  <section class="section dark">
+    <h2>Instalación</h2>
+    <div class="timeline">
+      <div>Evaluación</div>
+      <div>Configuración</div>
+      <div>Instalación</div>
+      <div>Soporte</div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© 2025 Domótica Accesible</p>
+  </footer>
 </body>
 </html>
